@@ -10,7 +10,7 @@ The following list contains features / improvements that does not exist in nGrid
 - [ ] Allow Custom Detail Row toggle control (manual on/off) and interaction control (Click, Double Click, etc...)
 
 ## Virtual Scroll
-- [ ] Horizontal Virtual Scroll
+- [ ] Horizontal Virtual Scroll ([#122](https://github.com/shlomiassaf/ngrid/issues/122))
 - [ ] Proper Behaviour for **Detail Rows** with **Virtual Scroll**
 
 ## UI Packs
